@@ -6,7 +6,7 @@ from pathlib import Path
 
 HOME_PATH = os.path.expanduser('~')
 OBSIDIAN_VAULT_NAME = 'vida'
-BASE_PATH = f'{HOME_PATH}/obsidian/{OBSIDIAN_VAULT_NAME}'
+BASE_PATH = os.path.join(HOME_PATH, 'src/gstvolvr', OBSIDIAN_VAULT_NAME)
 PENSIEVE_PATH = os.path.join(BASE_PATH, 'pensieve/day')
 CONCEPTS_PATH = os.path.join(BASE_PATH, 'concepts')
 SUMMARIES_PATH = os.path.join(BASE_PATH, 'summaries')
