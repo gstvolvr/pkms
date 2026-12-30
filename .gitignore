@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.backfill_cache.json
+backfill.txt
+photo_manifest.json
+photo_manifest.tsv
