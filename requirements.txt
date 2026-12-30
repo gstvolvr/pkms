@@ -2,3 +2,5 @@ python-frontmatter
 osxphotos
 geopy
 requests
+html2text
+beautifulsoup4
